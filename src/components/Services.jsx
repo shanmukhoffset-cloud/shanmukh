@@ -7,7 +7,7 @@ const TABS = [
   { id: "branding", label: "Branding & Finishing" },
 ];
 
-export default function Services({ onQuoteService }) {
+export default function Services({ onQuoteService, onHoverPreview }) {
   const [filter, setFilter] = useState("all");
 
   return (
@@ -19,7 +19,7 @@ export default function Services({ onQuoteService }) {
             <h2>What we print</h2>
           </div>
           <p className="sec-lead">
-            Nine regular jobs, priced by quantity and finish. Pick one, tell us
+            Twelve regular jobs, priced by quantity and finish. Pick one, tell us
             how many and by when — that is all the shop needs to quote.
           </p>
         </div>
@@ -46,11 +46,41 @@ export default function Services({ onQuoteService }) {
                 key={job.no}
                 className={`job${hidden ? " hide" : ""}`}
                 data-cat={job.cat}
+                onPointerEnter={(e) => {
+                  if (e.pointerType !== "mouse" || !onHoverPreview || !job.img) return;
+                  onHoverPreview({
+                    img: job.img,
+                    title: job.title,
+                    subtitle: job.tell,
+                    x: e.clientX,
+                    y: e.clientY,
+                  });
+                }}
+                onPointerMove={(e) => {
+                  if (e.pointerType !== "mouse" || !onHoverPreview || !job.img) return;
+                  onHoverPreview((prev) =>
+                    prev ? { ...prev, x: e.clientX, y: e.clientY } : prev
+                  );
+                }}
+                onPointerLeave={(e) => {
+                  if (e.pointerType !== "mouse" || !onHoverPreview) return;
+                  onHoverPreview(null);
+                }}
               >
                 <span className="no">{job.no}</span>
-                <div>
-                  <h3>{job.title}</h3>
-                  <p>{job.desc}</p>
+                <div className="job-main">
+                  {job.img ? (
+                    <img
+                      className="job-thumb"
+                      src={job.img}
+                      alt={job.title}
+                      loading="lazy"
+                    />
+                  ) : null}
+                  <div>
+                    <h3>{job.title}</h3>
+                    <p>{job.desc}</p>
+                  </div>
                 </div>
                 <p className="tell">
                   <b>Tell us</b>

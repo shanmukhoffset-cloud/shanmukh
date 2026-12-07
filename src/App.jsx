@@ -9,6 +9,7 @@ import Lightbox from "./components/Lightbox";
 import QuoteModal from "./components/QuoteModal";
 import FloatingContact from "./components/FloatingContact";
 import WelcomeScreen from "./components/WelcomeScreen";
+import HoverPreview from "./components/HoverPreview";
 import HomePage from "./pages/HomePage";
 import ServicesPage from "./pages/ServicesPage";
 import WeeklyJobsPage from "./pages/WeeklyJobsPage";
@@ -27,11 +28,13 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [quoteOpen, setQuoteOpen] = useState(false);
   const [lightboxItem, setLightboxItem] = useState(null);
+  const [hoverPreview, setHoverPreview] = useState(null);
   const qtyInputRef = useRef(null);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "auto" });
     setMenuOpen(false);
+    setHoverPreview(null);
   }, [pathname]);
 
   useEffect(() => {
@@ -73,6 +76,7 @@ export default function App() {
                 onSelectService={setSelectedService}
                 onOpenQuote={handleOpenQuote}
                 onOpenLightbox={setLightboxItem}
+                onHoverPreview={setHoverPreview}
                 qtyInputRef={qtyInputRef}
                 reduced={reduced}
               />
@@ -84,6 +88,7 @@ export default function App() {
               <ServicesPage
                 onQuoteService={handleOpenQuote}
                 onOpenLightbox={setLightboxItem}
+                onHoverPreview={setHoverPreview}
               />
             }
           />
@@ -128,6 +133,7 @@ export default function App() {
       </main>
       <Footer onOpenQuote={handleOpenQuote} />
       <FloatingContact />
+      <HoverPreview preview={hoverPreview} />
       <Lightbox item={lightboxItem} onClose={() => setLightboxItem(null)} />
       <QuoteModal
         open={quoteOpen}

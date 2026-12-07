@@ -8,6 +8,7 @@ export default function Hero({
   selectedService,
   onSelectService,
   onOpenQuote,
+  onHoverPreview,
   reduced,
 }) {
   const heroRef = useRef(null);
@@ -86,6 +87,26 @@ export default function Hero({
                       type="button"
                       aria-pressed={pressed ? "true" : "false"}
                       onClick={() => onSelectService(chip.service)}
+                      onPointerEnter={(e) => {
+                        if (e.pointerType !== "mouse" || !onHoverPreview) return;
+                        onHoverPreview({
+                          img: chip.img,
+                          title: chip.label,
+                          subtitle: chip.tell,
+                          x: e.clientX,
+                          y: e.clientY,
+                        });
+                      }}
+                      onPointerMove={(e) => {
+                        if (e.pointerType !== "mouse" || !onHoverPreview) return;
+                        onHoverPreview((prev) =>
+                          prev ? { ...prev, x: e.clientX, y: e.clientY } : prev
+                        );
+                      }}
+                      onPointerLeave={(e) => {
+                        if (e.pointerType !== "mouse" || !onHoverPreview) return;
+                        onHoverPreview(null);
+                      }}
                     >
                       {chip.label}
                     </button>

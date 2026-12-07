@@ -678,6 +678,9 @@ export default function Stage3D({ selectedService, onSelectService, reduced }) {
       "Calendars / Diaries": calendar,
       "Letterheads / Envelopes": envelope,
       "Binding / Corporate Gifts": gift,
+      "Photo Frames": calendar,
+      "ID Cards": visiting,
+      "Stamps": stickers,
     };
     focusMapRef.current = map;
     focusedObjRef.current = map[selectedService] || visiting;

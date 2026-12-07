@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f2e4"/>
+      <stop offset="100%" stop-color="#e9e0ca"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3c969"/>
+      <stop offset="50%" stop-color="#e39a12"/>
+      <stop offset="100%" stop-color="#a96f08"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b4f4a"/>
+      <stop offset="100%" stop-color="#14665e"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="14" stdDeviation="12" flood-color="#072e2b" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="455" width="800" height="145" fill="#dfd4ba"/>
+  <line x1="0" y1="455" x2="800" y2="455" stroke="#c8ba99" stroke-width="2"/>
+
+  <!-- Large Gold & Teak Frame -->
+  <g filter="url(#sh)" transform="translate(115,95)">
+    <rect x="0" y="0" width="320" height="390" rx="4" fill="#3a2614"/>
+    <rect x="16" y="16" width="288" height="358" fill="url(#gold)"/>
+    <rect x="26" y="26" width="268" height="338" fill="#fcfbf7"/>
+    <rect x="52" y="54" width="216" height="278" fill="url(#sky)"/>
+    <circle cx="195" cy="115" r="34" fill="#f3c969"/>
+    <path d="M52 270 L125 185 L185 245 L225 205 L268 255 L268 332 L52 332 Z" fill="#072e2b"/>
+    <path d="M52 290 L140 225 L200 280 L268 240 L268 332 L52 332 Z" fill="#e39a12" opacity="0.85"/>
+    <rect x="52" y="54" width="216" height="278" fill="none" stroke="#d9d4c4" stroke-width="2"/>
+  </g>
+
+  <!-- Tabletop Portrait Frame -->
+  <g filter="url(#sh)" transform="translate(465,165) rotate(3)">
+    <rect x="0" y="0" width="235" height="305" rx="4" fill="#072e2b"/>
+    <rect x="14" y="14" width="207" height="277" fill="#e39a12"/>
+    <rect x="22" y="22" width="191" height="261" fill="#fcfbf7"/>
+    <rect x="42" y="42" width="151" height="200" fill="#f7e3b8"/>
+    <circle cx="117" cy="108" r="32" fill="#bf3b1d"/>
+    <path d="M72 210 C72 168 162 168 162 210 Z" fill="#0b4f4a"/>
+    <text x="117" y="266" text-anchor="middle" font-family="Georgia,serif" font-size="14" fill="#072e2b" letter-spacing="2">CUSTOM FRAMED</text>
+  </g>
+</svg>

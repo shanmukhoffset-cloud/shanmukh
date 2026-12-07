@@ -21,6 +21,9 @@ export const SHOP = {
     stickers: "",
     logo: "",
     binding: "",
+    frames: "",
+    idcards: "",
+    stamps: "",
   },
 
   /* Real reviews replace the summary list when added, e.g.
@@ -34,36 +37,63 @@ export const STARTER_CHIPS = [
     service: "Visiting / Business Cards",
     tell: "Name, shop, phone — and how many cards",
     next: "We set the design, you approve it, then we print.",
+    img: "/assets/cards.jpg",
   },
   {
     label: "Flex Banner",
     service: "Flex / Banner / Vinyl Printing",
     tell: "Board size and what the banner must say",
     next: "We size the letters to be read from the road.",
+    img: "/assets/flex.jpg",
   },
   {
     label: "Wedding Cards",
     service: "Wedding Invitations",
     tell: "Names, date, venue — and how many cards",
     next: "We proof every name and date with you before printing.",
+    img: "/assets/wedding.jpg",
   },
   {
     label: "Flyers",
     service: "Brochures / Flyers / Pamphlets",
     tell: "The offer or event, and how many copies",
     next: "Digital for small runs, offset when quantity grows.",
+    img: "/assets/flyers.webp",
   },
   {
     label: "Stickers",
     service: "Stickers / Labels",
     tell: "Label size and how many pieces",
     next: "Cut to the size your packing actually needs.",
+    img: "/assets/stickers.jpg",
   },
   {
     label: "Logo Design",
     service: "Logo / Graphic Design",
     tell: "Your business name and what you sell",
     next: "Our designer drafts it; you pick and refine.",
+    img: "/assets/design.jpg",
+  },
+  {
+    label: "Photo Frames",
+    service: "Photo Frames",
+    tell: "Photo size, frame style — and how many frames",
+    next: "We print and frame it neatly, ready to hang or gift.",
+    img: "/assets/frames.svg",
+  },
+  {
+    label: "ID Cards",
+    service: "ID Cards",
+    tell: "School or office name, lanyard — and quantity",
+    next: "We proof every name and print crisp, durable PVC cards.",
+    img: "/assets/idcards.svg",
+  },
+  {
+    label: "Stamps",
+    service: "Stamps",
+    tell: "Text or seal details, self-ink or wooden — and size",
+    next: "We set the impression clearly and make it ready fast.",
+    img: "/assets/stamps.svg",
   },
 ];
 
@@ -76,6 +106,7 @@ export const SERVICES = [
     tell: "Name, shop, phone, quantity",
     priceKey: "cards",
     service: "Visiting / Business Cards",
+    img: "/assets/cards.jpg",
   },
   {
     no: "02",
@@ -85,6 +116,7 @@ export const SERVICES = [
     tell: "Board size, wording, date needed",
     priceKey: "flex",
     service: "Flex / Banner / Vinyl Printing",
+    img: "/assets/flex.jpg",
   },
   {
     no: "03",
@@ -94,6 +126,7 @@ export const SERVICES = [
     tell: "The offer, quantity, area to cover",
     priceKey: "brochures",
     service: "Brochures / Flyers / Pamphlets",
+    img: "/assets/flyers.webp",
   },
   {
     no: "04",
@@ -103,6 +136,7 @@ export const SERVICES = [
     tell: "Names, date, venue, quantity",
     priceKey: "wedding",
     service: "Wedding Invitations",
+    img: "/assets/wedding.jpg",
   },
   {
     no: "05",
@@ -112,6 +146,7 @@ export const SERVICES = [
     tell: "Quantity and your logo / photo",
     priceKey: "calendars",
     service: "Calendars / Diaries",
+    img: "/assets/calendar.jpg",
   },
   {
     no: "06",
@@ -121,6 +156,7 @@ export const SERVICES = [
     tell: "Logo file and quantity",
     priceKey: "letterheads",
     service: "Letterheads / Envelopes",
+    img: "/assets/cards.jpg",
   },
   {
     no: "07",
@@ -130,6 +166,7 @@ export const SERVICES = [
     tell: "Label size and pieces",
     priceKey: "stickers",
     service: "Stickers / Labels",
+    img: "/assets/stickers.jpg",
   },
   {
     no: "08",
@@ -139,6 +176,7 @@ export const SERVICES = [
     tell: "Business name, what you sell",
     priceKey: "logo",
     service: "Logo / Graphic Design",
+    img: "/assets/design.jpg",
   },
   {
     no: "09",
@@ -148,6 +186,37 @@ export const SERVICES = [
     tell: "Pages, copies, binding type",
     priceKey: "binding",
     service: "Binding / Corporate Gifts",
+    img: "/assets/design.jpg",
+  },
+  {
+    no: "10",
+    cat: "branding",
+    title: "Photo Frames",
+    desc: "Custom photo prints and framed pieces for homes, gifts, and shop walls.",
+    tell: "Photo size, frame style, quantity",
+    priceKey: "frames",
+    service: "Photo Frames",
+    img: "/assets/frames.svg",
+  },
+  {
+    no: "11",
+    cat: "business",
+    title: "ID Cards",
+    desc: "Durable PVC ID cards and lanyards for schools, colleges, offices, and events.",
+    tell: "Names/photos, lanyard, quantity",
+    priceKey: "idcards",
+    service: "ID Cards",
+    img: "/assets/idcards.svg",
+  },
+  {
+    no: "12",
+    cat: "business",
+    title: "Stamps",
+    desc: "Self-inking, pre-inked, and wooden rubber stamps for shops, offices, and doctors.",
+    tell: "Stamp wording, size, ink colour",
+    priceKey: "stamps",
+    service: "Stamps",
+    img: "/assets/stamps.svg",
   },
 ];
 
@@ -257,6 +326,27 @@ export const COUNTER_ITEMS = [
     img: "/assets/calendar.jpg",
     alt: "Printed wall calendar",
   },
+  {
+    caption: "Custom Photo Frames",
+    tag: "Framing",
+    title: "Photo Frames",
+    img: "/assets/frames.svg",
+    alt: "Custom wooden and gold-trimmed photo frames",
+  },
+  {
+    caption: "PVC ID Cards & Lanyards",
+    tag: "Schools · Offices",
+    title: "ID Cards",
+    img: "/assets/idcards.svg",
+    alt: "Printed PVC ID cards with lanyards",
+  },
+  {
+    caption: "Self-Inking & Wooden Stamps",
+    tag: "Same Day",
+    title: "Stamps",
+    img: "/assets/stamps.svg",
+    alt: "Self-inking and wooden rubber stamps with ink pad",
+  },
 ];
 
 export const DEFAULT_REVIEWS = [
@@ -312,5 +402,8 @@ export const QUOTE_SERVICE_OPTIONS = [
   "Stickers / Labels",
   "Logo / Graphic Design",
   "Binding / Corporate Gifts",
+  "Photo Frames",
+  "ID Cards",
+  "Stamps",
   "Something else",
 ];

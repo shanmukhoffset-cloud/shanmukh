@@ -1,10 +1,17 @@
 import Services from "../components/Services";
 import DesignDesk from "../components/DesignDesk";
 
-export default function ServicesPage({ onQuoteService, onOpenLightbox }) {
+export default function ServicesPage({
+  onQuoteService,
+  onOpenLightbox,
+  onHoverPreview,
+}) {
   return (
     <>
-      <Services onQuoteService={onQuoteService} />
+      <Services
+        onQuoteService={onQuoteService}
+        onHoverPreview={onHoverPreview}
+      />
       <DesignDesk onOpenLightbox={onOpenLightbox} />
     </>
   );

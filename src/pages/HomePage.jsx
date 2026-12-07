@@ -11,6 +11,7 @@ export default function HomePage({
   onSelectService,
   onOpenQuote,
   onOpenLightbox,
+  onHoverPreview,
   qtyInputRef,
   reduced,
 }) {
@@ -20,9 +21,13 @@ export default function HomePage({
         selectedService={selectedService}
         onSelectService={onSelectService}
         onOpenQuote={onOpenQuote}
+        onHoverPreview={onHoverPreview}
         reduced={reduced}
       />
-      <Services onQuoteService={onOpenQuote} />
+      <Services
+        onQuoteService={onOpenQuote}
+        onHoverPreview={onHoverPreview}
+      />
       <WeeklyJobs />
       <PrintMethods reduced={reduced} />
       <DesignDesk onOpenLightbox={onOpenLightbox} />
