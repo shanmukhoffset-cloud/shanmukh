@@ -1,0 +1,316 @@
+/* ============================================================
+   EDIT YOUR SHOP DETAILS HERE — this is the only place.
+   Fill a value in and it appears on the site automatically.
+   Leave "" and that item stays hidden. Examples in comments.
+   ============================================================ */
+export const SHOP = {
+  phone: "+91 99666 42608", // e.g. "+91 98765 43210"  -> call buttons appear
+  whatsapp: "919966642608", // digits only, e.g. "919876543210" -> WhatsApp buttons appear
+  address: "", // e.g. "Shop 12, Main Road, Shapur Nagar, Hyderabad 500055"
+  hours: "", // e.g. "Mon–Sat, 9 AM – 9 PM"
+  email: "", // e.g. "shanmukhprints@example.com"
+
+  /* Starting prices shown beside each service. e.g. cards: "₹499 / 100 pcs" */
+  prices: {
+    cards: "",
+    flex: "",
+    brochures: "",
+    wedding: "",
+    calendars: "",
+    letterheads: "",
+    stickers: "",
+    logo: "",
+    binding: "",
+  },
+
+  /* Real reviews replace the summary list when added, e.g.
+     { text: "Best printing shop in Shapur Nagar.", name: "Ramesh", when: "Jan 2026" } */
+  reviews: [],
+};
+
+export const STARTER_CHIPS = [
+  {
+    label: "Visiting Cards",
+    service: "Visiting / Business Cards",
+    tell: "Name, shop, phone — and how many cards",
+    next: "We set the design, you approve it, then we print.",
+  },
+  {
+    label: "Flex Banner",
+    service: "Flex / Banner / Vinyl Printing",
+    tell: "Board size and what the banner must say",
+    next: "We size the letters to be read from the road.",
+  },
+  {
+    label: "Wedding Cards",
+    service: "Wedding Invitations",
+    tell: "Names, date, venue — and how many cards",
+    next: "We proof every name and date with you before printing.",
+  },
+  {
+    label: "Flyers",
+    service: "Brochures / Flyers / Pamphlets",
+    tell: "The offer or event, and how many copies",
+    next: "Digital for small runs, offset when quantity grows.",
+  },
+  {
+    label: "Stickers",
+    service: "Stickers / Labels",
+    tell: "Label size and how many pieces",
+    next: "Cut to the size your packing actually needs.",
+  },
+  {
+    label: "Logo Design",
+    service: "Logo / Graphic Design",
+    tell: "Your business name and what you sell",
+    next: "Our designer drafts it; you pick and refine.",
+  },
+];
+
+export const SERVICES = [
+  {
+    no: "01",
+    cat: "business",
+    title: "Visiting & Business Cards",
+    desc: "Cards for shops, offices and professionals. No artwork? The designer sets it in the shop.",
+    tell: "Name, shop, phone, quantity",
+    priceKey: "cards",
+    service: "Visiting / Business Cards",
+  },
+  {
+    no: "02",
+    cat: "business",
+    title: "Flex, Banner & Vinyl",
+    desc: "Shop boards, offer banners and event backdrops, sized to be read from the road.",
+    tell: "Board size, wording, date needed",
+    priceKey: "flex",
+    service: "Flex / Banner / Vinyl Printing",
+  },
+  {
+    no: "03",
+    cat: "business",
+    title: "Brochures, Flyers & Pamphlets",
+    desc: "Handbills and posters that carry an opening, an offer or an event across the neighbourhood.",
+    tell: "The offer, quantity, area to cover",
+    priceKey: "brochures",
+    service: "Brochures / Flyers / Pamphlets",
+  },
+  {
+    no: "04",
+    cat: "business",
+    title: "Wedding Invitations",
+    desc: "Invitation cards designed with the family, proofed name by name, printed clean.",
+    tell: "Names, date, venue, quantity",
+    priceKey: "wedding",
+    service: "Wedding Invitations",
+  },
+  {
+    no: "05",
+    cat: "business",
+    title: "Calendars & Diaries",
+    desc: "Customised calendars and diaries that carry your business name through the whole year.",
+    tell: "Quantity and your logo / photo",
+    priceKey: "calendars",
+    service: "Calendars / Diaries",
+  },
+  {
+    no: "06",
+    cat: "business",
+    title: "Letterheads & Envelopes",
+    desc: "Office stationery matched to your card and logo — digital or offset, by quantity.",
+    tell: "Logo file and quantity",
+    priceKey: "letterheads",
+    service: "Letterheads / Envelopes",
+  },
+  {
+    no: "07",
+    cat: "branding",
+    title: "Stickers & Labels",
+    desc: "Product labels, packaging stickers and branding seals in the sizes your packing needs.",
+    tell: "Label size and pieces",
+    priceKey: "stickers",
+    service: "Stickers / Labels",
+  },
+  {
+    no: "08",
+    cat: "branding",
+    title: "Logo & Graphic Design",
+    desc: "Logos and layouts from the shop designer — the friendly help reviewers mention often.",
+    tell: "Business name, what you sell",
+    priceKey: "logo",
+    service: "Logo / Graphic Design",
+  },
+  {
+    no: "09",
+    cat: "branding",
+    title: "Binding & Corporate Gifts",
+    desc: "Saddle stitch, spiral and perfect binding, plus customised gifts for staff and clients.",
+    tell: "Pages, copies, binding type",
+    priceKey: "binding",
+    service: "Binding / Corporate Gifts",
+  },
+];
+
+export const WEEKLY_JOBS = [
+  {
+    jobno: "Job 01 — The Wedding",
+    title: "Invitations the family proof-reads twice",
+    desc: "Names, dates, venue, muhurtham — one spelling mistake ruins the card. So the design is checked with the family before a single sheet is printed.",
+    checks: [
+      "Every name and date proofed with you",
+      "Design help if you have no artwork",
+      "Printed clean, ready before the function",
+    ],
+    img: "/assets/wedding.jpg",
+    alt: "Traditional Indian wedding invitation suite with envelope",
+    flip: false,
+  },
+  {
+    jobno: "Job 02 — The Shop Opening",
+    title: "A board people can read from the road",
+    desc: "A flex banner only works if a passing customer reads it in two seconds. Size, letter height and contrast are set for the street, not the screen.",
+    checks: [
+      "Flex, banner and vinyl at full street size",
+      "Wording kept short and bold",
+      "Finished to last outdoors",
+    ],
+    img: "/assets/flex.jpg",
+    alt: "Large flex banners printed and displayed outdoors",
+    flip: true,
+  },
+  {
+    jobno: "Job 03 — The New Business",
+    title: "First cards, first impression",
+    desc: "A new shop needs a logo, a card and a board that match. All three are designed and printed here, so the name looks the same everywhere.",
+    checks: [
+      "Logo, card and letterhead matched",
+      "Small first runs welcome",
+      "Reorder the same design any time",
+    ],
+    img: "/assets/cards.jpg",
+    alt: "Stacks of freshly printed visiting cards in many designs",
+    flip: false,
+  },
+];
+
+export const PRINT_METHODS = [
+  {
+    swatchClass: "sw-digital",
+    title: "Digital",
+    desc: "Quick, clean prints for everyday jobs. Small runs welcome, no big minimum.",
+    best: "Best for — cards, small batches",
+  },
+  {
+    swatchClass: "sw-offset",
+    title: "Offset",
+    desc: "Consistent colour across bulk work, where the per-piece price drops as quantity grows.",
+    best: "Best for — brochures, calendars",
+  },
+  {
+    swatchClass: "sw-screen",
+    title: "Screen",
+    desc: "Bold, lasting prints for customised work and corporate gifting.",
+    best: "Best for — gifts, custom items",
+  },
+  {
+    swatchClass: "sw-flex",
+    title: "Flex & Vinyl",
+    desc: "Boards and banners at full street size, finished to hold up outdoors.",
+    best: "Best for — boards, banners",
+  },
+];
+
+export const FINISHING_ITEMS = [
+  {
+    title: "Binding",
+    desc: "Saddle stitch, spiral and perfect binding for brochures and books.",
+  },
+  {
+    title: "Labels & Stickers",
+    desc: "Cut to the size your product packing actually needs.",
+  },
+  {
+    title: "Corporate Gifts",
+    desc: "Customised gifts for staff and clients, printed in the shop.",
+  },
+];
+
+export const COUNTER_ITEMS = [
+  {
+    caption: "Brochures, Flyers & Pamphlets",
+    tag: "Offset · Digital",
+    title: "Brochures & Flyers",
+    img: "/assets/flyers.webp",
+    alt: "Colourful printed flyers and leaflets",
+  },
+  {
+    caption: "Stickers & Product Labels",
+    tag: "Branding",
+    title: "Stickers & Labels",
+    img: "/assets/stickers.jpg",
+    alt: "Sheet of printed stickers and labels",
+  },
+  {
+    caption: "Customised Calendars & Diaries",
+    tag: "Business",
+    title: "Calendars & Diaries",
+    img: "/assets/calendar.jpg",
+    alt: "Printed wall calendar",
+  },
+];
+
+export const DEFAULT_REVIEWS = [
+  {
+    title: "Low, reasonable prices",
+    desc: "The point reviewers raise most — good printing that does not strain a small business budget.",
+  },
+  {
+    title: "Clean, neat work",
+    desc: "Finishing customers are happy to hand to their own customers.",
+  },
+  {
+    title: "Ready on time",
+    desc: "Jobs finished on schedule, even when the deadline is close.",
+  },
+  {
+    title: "Friendly, humble service",
+    desc: "Patient help from the team and designer on format, quantity and design choices.",
+  },
+];
+
+export const VISIT_STEPS = [
+  {
+    n: "1",
+    title: "Say what you need",
+    desc: "The item, the approximate quantity, and the date you need it by.",
+  },
+  {
+    n: "2",
+    title: "Approve the design",
+    desc: "Check the artwork and details with the designer before anything is printed.",
+  },
+  {
+    n: "3",
+    title: "We print & finish",
+    desc: "Digital, offset, screen or large format — with binding where the job needs it.",
+  },
+  {
+    n: "4",
+    title: "Collect on time",
+    desc: "Pick the finished work up from Shapur Nagar, ready when promised.",
+  },
+];
+
+export const QUOTE_SERVICE_OPTIONS = [
+  "Visiting / Business Cards",
+  "Flex / Banner / Vinyl Printing",
+  "Brochures / Flyers / Pamphlets",
+  "Posters",
+  "Wedding Invitations",
+  "Letterheads / Envelopes",
+  "Calendars / Diaries",
+  "Stickers / Labels",
+  "Logo / Graphic Design",
+  "Binding / Corporate Gifts",
+  "Something else",
+];
