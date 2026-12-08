@@ -57,6 +57,9 @@ export default function Hero({
       <div className="wrap">
         <div className="hero-grid">
           <div>
+            <p className="hero-kicker">
+              Printers &amp; Graphic Designers · Shapur Nagar, Hyderabad
+            </p>
             <h1>
               Neat printing.
               <br />

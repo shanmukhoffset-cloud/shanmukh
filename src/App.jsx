@@ -19,6 +19,49 @@ import VisitPage from "./pages/VisitPage";
 import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
 import TermsPage from "./pages/TermsPage";
 
+const ROUTE_META = {
+  "/": {
+    title: "Printers in Shapur Nagar, Hyderabad | Shanmukh Graphics & Prints",
+    description:
+      "Printers in Shapur Nagar, Hyderabad. Visiting cards, bill books, flex banners, wedding cards, ID cards, stamps, photo frames & logo design. 4.9★ rated.",
+  },
+  "/services": {
+    title: "Services & Price List | Shanmukh Graphics & Prints",
+    description:
+      "Visiting cards, bill books, flex banners, brochures, wedding cards, stickers, photo frames, ID cards, stamps & logo design in Shapur Nagar.",
+  },
+  "/weekly-jobs": {
+    title: "Weekly Print Jobs | Shanmukh Graphics & Prints",
+    description:
+      "Wedding invitations, shop opening flex banners, and complete new business printing kits in Shapur Nagar, Hyderabad.",
+  },
+  "/print-types": {
+    title: "Digital, Offset, Screen & Flex | Shanmukh Graphics & Prints",
+    description:
+      "We match Digital, Offset, Screen, and Flex & Vinyl printing to your job and quantity for crisp, cost-effective results.",
+  },
+  "/reviews": {
+    title: "Customer Reviews (4.9★) | Shanmukh Graphics & Prints",
+    description:
+      "Rated 4.9★ from 24 reviews over 13+ years in Shapur Nagar, Hyderabad for neat work, honest prices, and on-time delivery.",
+  },
+  "/visit": {
+    title: "Visit & Order | Shanmukh Graphics & Prints, Shapur Nagar",
+    description:
+      "Visit Nawaz Reddy Complex, Shapur Nagar, Hyderabad or call +91 99666 42608 for instant printing quotes on WhatsApp.",
+  },
+  "/privacy-policy": {
+    title: "Privacy & Security Policy | Shanmukh Graphics & Prints",
+    description:
+      "How Shanmukh Graphics & Prints protects your contact details and print artwork.",
+  },
+  "/terms": {
+    title: "Terms & Print Policies | Shanmukh Graphics & Prints",
+    description:
+      "Quotations, proof approval, colour tolerance, and print policies at Shanmukh Graphics & Prints.",
+  },
+};
+
 export default function App() {
   const { pathname } = useLocation();
   const reduced = useReducedMotion();
@@ -38,6 +81,18 @@ export default function App() {
     setMenuOpen(false);
     setQuoteOpen(false);
     setHoverPreview(null);
+
+    const meta = ROUTE_META[pathname] || ROUTE_META["/"];
+    document.title = meta.title;
+    const descEl = document.querySelector('meta[name="description"]');
+    if (descEl) descEl.setAttribute("content", meta.description);
+    const canonEl = document.querySelector('link[rel="canonical"]');
+    if (canonEl) {
+      canonEl.setAttribute(
+        "href",
+        `https://www.shanmukhgraphics.in${pathname === "/" ? "/" : pathname}`
+      );
+    }
   }, [pathname]);
 
   useEffect(() => {

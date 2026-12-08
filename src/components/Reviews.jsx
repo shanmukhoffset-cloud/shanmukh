@@ -9,6 +9,7 @@ export default function Reviews() {
         <div className="rev-grid">
           <div className="score reveal">
             <p className="sec-tag">Reviews</p>
+            <h2 className="sr-only">Customer Reviews &amp; Ratings</h2>
             <div className="big">4.9</div>
             <div className="coin-scene" aria-hidden="true">
               <div className="coin">
