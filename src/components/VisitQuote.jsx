@@ -36,7 +36,19 @@ export default function VisitQuote({
           <div className="facts">
             <div>
               <b>Where</b>
-              <p>{SHOP.address || "Shapur Nagar, Hyderabad"}</p>
+              <p>
+                {SHOP.mapUrl ? (
+                  <a
+                    href={SHOP.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {SHOP.address || "Shapur Nagar, Hyderabad"}
+                  </a>
+                ) : (
+                  SHOP.address || "Shapur Nagar, Hyderabad"
+                )}
+              </p>
             </div>
             {SHOP.hours ? (
               <div>
@@ -82,6 +94,35 @@ export default function VisitQuote({
           className="ticket reveal"
         />
       </div>
+
+      {SHOP.mapEmbedUrl ? (
+        <div className="wrap">
+          <div className="visit-map-box">
+            <div className="visit-map-head">
+              <div>
+                <span className="sec-tag">Shop Location</span>
+                <h3>Find us in Shapur Nagar</h3>
+              </div>
+              <a
+                className="btn btn-marigold"
+                href={SHOP.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Google Maps →
+              </a>
+            </div>
+            <iframe
+              className="visit-map-frame"
+              title="Shanmukh Graphics & Prints location map"
+              src={SHOP.mapEmbedUrl}
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 }

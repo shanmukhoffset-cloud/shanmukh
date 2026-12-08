@@ -6,7 +6,12 @@
 export const SHOP = {
   phone: "+91 99666 42608", // e.g. "+91 98765 43210"  -> call buttons appear
   whatsapp: "919966642608", // digits only, e.g. "919876543210" -> WhatsApp buttons appear
-  address: "", // e.g. "Shop 12, Main Road, Shapur Nagar, Hyderabad 500055"
+  address:
+    "Nawaz Reddy Complex, Plot No. 32-203/1, near Body Care Gym, LB Nagar, Shapur Nagar, IDA, Hyderabad - 500055",
+  mapUrl:
+    "https://www.google.com/maps/search/?api=1&query=Shanmukh%20Graphics%20%26%20Prints%2C%20Nawaz%20Reddy%20Complex%2C%20Plot%20No.%2032-203%2F1%2C%20near%20Body%20Care%20Gym%2C%20LB%20Nagar%2C%20Shapur%20Nagar%2C%20IDA%2C%20Hyderabad%20500055",
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=Shanmukh%20Graphics%20%26%20Prints%2C%20Nawaz%20Reddy%20Complex%2C%20Plot%20No.%2032-203%2F1%2C%20Shapur%20Nagar%2C%20Hyderabad%20500055&z=16&output=embed",
   hours: "", // e.g. "Mon–Sat, 9 AM – 9 PM"
   email: "", // e.g. "shanmukhprints@example.com"
 

@@ -70,7 +70,19 @@ export default function Footer({ onOpenQuote }) {
           <div>
             <h4>The Shop</h4>
             <ul>
-              <li>{SHOP.address || "Shapur Nagar, Hyderabad"}</li>
+              <li>
+                {SHOP.mapUrl ? (
+                  <a
+                    href={SHOP.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {SHOP.address || "Shapur Nagar, Hyderabad"}
+                  </a>
+                ) : (
+                  SHOP.address || "Shapur Nagar, Hyderabad"
+                )}
+              </li>
               {SHOP.phone ? (
                 <li>
                   <a className="inline-icon-link" href={phoneHref}>

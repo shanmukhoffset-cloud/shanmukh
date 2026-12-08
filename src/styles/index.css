@@ -203,6 +203,10 @@ body.menu-open .mobile-menu{display:flex}
 .facts div{display:grid;grid-template-columns:150px 1fr;gap:20px}
 .facts b{font-family:var(--mono);font-size:.74rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--marigold);padding-top:5px}
 .facts a{border-bottom:2px solid var(--marigold);font-weight:700}
+.visit-map-box{margin-top:56px;border:2px solid rgba(243,201,105,.6);background:var(--paper);color:var(--ink);box-shadow:14px 14px 0 rgba(227,154,18,.82),0 28px 56px rgba(0,0,0,.45)}
+.visit-map-head{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:20px 24px;background:var(--paper);border-bottom:1.5px solid var(--ink)}
+.visit-map-head h3{font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--peacock-deep);margin-top:4px}
+.visit-map-frame{width:100%;height:340px;border:0;display:block}
 .ticket{background:var(--paper);color:var(--ink);padding:40px;position:relative}
 .ticket::before{content:"";position:absolute;top:0;bottom:0;left:14px;border-left:2px dashed var(--line)}
 .ticket-inner{margin-left:22px}
