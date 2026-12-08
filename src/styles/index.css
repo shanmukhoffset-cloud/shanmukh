@@ -45,7 +45,7 @@ img{display:block;max-width:100%}
 .masthead-inner{display:flex;align-items:center;gap:28px}
 .masthead-logo{width:118px;height:118px;object-fit:contain;flex:0 0 auto;mix-blend-mode:multiply}
 .masthead-text{text-align:left;flex:1;min-width:0}
-.masthead .name{font-family:var(--display);font-size:clamp(2.8rem,8.5vw,6.8rem);letter-spacing:.04em;line-height:.95;color:var(--peacock-deep)}
+.masthead .name{font-family:var(--display);font-size:clamp(1.85rem,6.8vw,6.4rem);letter-spacing:.04em;line-height:.95;color:var(--peacock-deep);white-space:nowrap}
 .masthead .sub{display:flex;align-items:center;gap:22px;justify-content:flex-start;margin-top:14px;font-weight:800;letter-spacing:.52em;text-transform:uppercase;font-size:clamp(.72rem,2vw,1rem);text-indent:.52em}
 .masthead .sub::after{content:"";height:2px;background:var(--marigold);flex:0 1 180px}
 .navbar{position:sticky;top:0;z-index:60;background:var(--paper);border-top:3px double var(--ink);border-bottom:1px solid var(--ink)}
@@ -375,9 +375,10 @@ footer a:hover,.foot-quote-link:hover{color:var(--marigold)}
   .topbar .wrap{justify-content:center;text-align:center}
   .topbar .hide-s{display:none}
   .masthead{padding:26px 0 22px}
-  .masthead-inner{gap:16px}
-  .masthead-logo{width:76px;height:76px}
-  .masthead .sub{letter-spacing:.26em;text-indent:.26em;gap:12px}
+  .masthead-inner{gap:12px}
+  .masthead-logo{width:64px;height:64px}
+  .masthead .name{font-size:clamp(1.6rem,7.6vw,2.5rem)}
+  .masthead .sub{font-size:.66rem;letter-spacing:.2em;text-indent:.2em;gap:10px}
   .navbar .wrap{gap:10px}
   .nav-left{gap:10px}
   .nav-call{font-size:.82rem}
