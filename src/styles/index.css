@@ -136,6 +136,11 @@ body.menu-open .mobile-menu{display:flex}
 .week-row:last-child{border-bottom:0;padding-bottom:8px}
 .week-row figure{margin:0}
 .week-row img{width:100%;height:420px;object-fit:cover}
+.week-3d-figure{height:420px;background:radial-gradient(620px 360px at 50% 25%,rgba(227,154,18,.22),transparent 68%),linear-gradient(155deg,#0a3d39 0%,var(--peacock-deep) 55%,#041d1b 100%)}
+.week-3d-wrap{position:relative;width:100%;height:100%}
+.week-3d-canvas{position:absolute;inset:0;cursor:grab;touch-action:pan-y}
+.week-3d-canvas:active{cursor:grabbing}
+.week-3d-canvas canvas{display:block}
 .week-row.flip figure{order:2}
 .week-row .jobno{font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--marigold)}
 .week-row h3{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,3.4vw,2.7rem);margin:14px 0 16px}
@@ -365,7 +370,7 @@ footer a:hover,.foot-quote-link:hover{color:var(--marigold)}
   .hero-photo img{height:480px}
   .week-row{grid-template-columns:1fr;gap:30px}
   .week-row.flip figure{order:0}
-  .week-row img{height:360px}
+  .week-row img,.week-3d-figure{height:360px}
   .methods{grid-template-columns:1fr 1fr}
   .method:nth-child(3){border-left:0}
   .method:nth-child(n+3){border-top:1px solid var(--line)}

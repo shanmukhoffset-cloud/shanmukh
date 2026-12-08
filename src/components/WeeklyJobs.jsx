@@ -1,6 +1,7 @@
 import { WEEKLY_JOBS } from "../config/shop";
+import NewBusiness3D from "./NewBusiness3D";
 
-export default function WeeklyJobs() {
+export default function WeeklyJobs({ reduced }) {
   return (
     <section className="sec weekly" id="weekly">
       <div className="wrap">
@@ -19,8 +20,12 @@ export default function WeeklyJobs() {
             key={job.jobno}
             className={`week-row${job.flip ? " flip" : ""} reveal`}
           >
-            <figure>
-              <img src={job.img} alt={job.alt} loading="lazy" />
+            <figure className={job.is3D ? "week-3d-figure" : undefined}>
+              {job.is3D ? (
+                <NewBusiness3D reduced={reduced} />
+              ) : (
+                <img src={job.img} alt={job.alt} loading="lazy" />
+              )}
             </figure>
             <div>
               <p className="jobno">{job.jobno}</p>

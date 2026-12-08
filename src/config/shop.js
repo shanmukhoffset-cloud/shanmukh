@@ -282,6 +282,7 @@ export const WEEKLY_JOBS = [
     img: "/assets/cards.jpg",
     alt: "Stacks of freshly printed visiting cards in many designs",
     flip: false,
+    is3D: true,
   },
 ];
 

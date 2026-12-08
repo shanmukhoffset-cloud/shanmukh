@@ -94,7 +94,12 @@ export default function App() {
           />
           <Route
             path="/weekly-jobs"
-            element={<WeeklyJobsPage onOpenLightbox={setLightboxItem} />}
+            element={
+              <WeeklyJobsPage
+                reduced={reduced}
+                onOpenLightbox={setLightboxItem}
+              />
+            }
           />
           <Route
             path="/print-types"

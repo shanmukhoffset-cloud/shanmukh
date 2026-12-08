@@ -29,7 +29,7 @@ export default function HomePage({
         onHoverPreview={onHoverPreview}
         onOpenLightbox={onOpenLightbox}
       />
-      <WeeklyJobs />
+      <WeeklyJobs reduced={reduced} />
       <PrintMethods reduced={reduced} />
       <DesignDesk onOpenLightbox={onOpenLightbox} />
       <Reviews />
