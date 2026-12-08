@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
+import { SITE_MAINTENANCE_ERROR } from "./config/shop";
 import { useMotionEffects, useReducedMotion } from "./hooks/useMotionEffects";
+import SiteError from "./components/SiteError";
 import Topbar from "./components/Topbar";
 import Masthead from "./components/Masthead";
 import Navbar from "./components/Navbar";
@@ -77,6 +79,10 @@ export default function App() {
   const qtyInputRef = useRef(null);
 
   useEffect(() => {
+    if (SITE_MAINTENANCE_ERROR) {
+      document.title = "503 — Service Unavailable";
+      return;
+    }
     window.scrollTo({ top: 0, behavior: "auto" });
     setMenuOpen(false);
     setQuoteOpen(false);
@@ -113,6 +119,10 @@ export default function App() {
     }
     setQuoteOpen(true);
   };
+
+  if (SITE_MAINTENANCE_ERROR) {
+    return <SiteError />;
+  }
 
   return (
     <>

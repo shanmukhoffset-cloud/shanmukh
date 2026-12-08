@@ -1,3 +1,6 @@
+/* Set to false to restore the full site */
+export const SITE_MAINTENANCE_ERROR = true;
+
 /* ============================================================
    EDIT YOUR SHOP DETAILS HERE — this is the only place.
    Fill a value in and it appears on the site automatically.
