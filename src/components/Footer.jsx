@@ -111,6 +111,11 @@ export default function Footer({ onOpenQuote }) {
           </span>
           <span>Digital · Offset · Screen · Flex · Vinyl</span>
         </div>
+        <div className="foot-credit">
+          Developed by <strong>Lohith Sripada</strong> ·{" "}
+          <a href="tel:8374446877">8374446877</a> /{" "}
+          <a href="tel:6301865010">6301865010</a>
+        </div>
       </div>
     </footer>
   );

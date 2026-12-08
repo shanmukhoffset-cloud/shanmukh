@@ -248,6 +248,9 @@ footer a:hover,.foot-quote-link:hover{color:var(--marigold)}
 .foot-quote-link{background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:left}
 .foot-legal a{border-bottom:1px solid rgba(227,154,18,.5)}
 .foot-bar{border-top:1px solid rgba(252,251,247,.16);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+.foot-credit{border-top:1px dashed rgba(252,251,247,.12);padding:14px 0 22px;text-align:center;font-family:var(--mono);font-size:.76rem;letter-spacing:.08em;color:#cfe0db}
+.foot-credit strong{color:var(--marigold)}
+.foot-credit a{border-bottom:1px solid rgba(227,154,18,.45)}
 
 /* ---------- policy & security pages ---------- */
 .policy-sec{background:var(--paper)}
