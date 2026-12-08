@@ -16,6 +16,8 @@ import WeeklyJobsPage from "./pages/WeeklyJobsPage";
 import PrintTypesPage from "./pages/PrintTypesPage";
 import ReviewsPage from "./pages/ReviewsPage";
 import VisitPage from "./pages/VisitPage";
+import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
+import TermsPage from "./pages/TermsPage";
 
 export default function App() {
   const { pathname } = useLocation();
@@ -34,6 +36,7 @@ export default function App() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "auto" });
     setMenuOpen(false);
+    setQuoteOpen(false);
     setHoverPreview(null);
   }, [pathname]);
 
@@ -121,6 +124,8 @@ export default function App() {
               />
             }
           />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/terms" element={<TermsPage />} />
           <Route
             path="*"
             element={

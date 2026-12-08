@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { QUOTE_SERVICE_OPTIONS, SHOP } from "../config/shop";
 import { WhatsAppIcon } from "./Icons";
 
@@ -168,6 +169,12 @@ export default function QuoteForm({
             <WhatsAppIcon size={18} /> Get a Quote
           </button>
         </div>
+        <p className="form-security-note">
+          Sent directly via WhatsApp · Never sold or shared. By continuing, you
+          agree to our{" "}
+          <Link to="/privacy-policy">Privacy &amp; Security Policy</Link> and{" "}
+          <Link to="/terms">Terms</Link>.
+        </p>
       </div>
     </form>
   );

@@ -47,6 +47,12 @@ export default function Footer({ onOpenQuote }) {
                 <Link to="/visit">Visit &amp; Order</Link>
               </li>
               <li>
+                <Link to="/privacy-policy">Privacy &amp; Security</Link>
+              </li>
+              <li>
+                <Link to="/terms">Terms &amp; Policies</Link>
+              </li>
+              <li>
                 <button
                   type="button"
                   className="foot-quote-link"
@@ -99,6 +105,10 @@ export default function Footer({ onOpenQuote }) {
         </div>
         <div className="foot-bar">
           <span>© 2026 Shanmukh Graphics &amp; Prints</span>
+          <span className="foot-legal">
+            <Link to="/privacy-policy">Privacy &amp; Security</Link> ·{" "}
+            <Link to="/terms">Terms &amp; Policies</Link>
+          </span>
           <span>Digital · Offset · Screen · Flex · Vinyl</span>
         </div>
       </div>
