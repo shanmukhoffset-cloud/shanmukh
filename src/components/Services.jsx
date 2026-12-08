@@ -7,7 +7,11 @@ const TABS = [
   { id: "branding", label: "Branding & Finishing" },
 ];
 
-export default function Services({ onQuoteService, onHoverPreview }) {
+export default function Services({
+  onQuoteService,
+  onHoverPreview,
+  onOpenLightbox,
+}) {
   const [filter, setFilter] = useState("all");
 
   return (
@@ -19,8 +23,8 @@ export default function Services({ onQuoteService, onHoverPreview }) {
             <h2>What we print</h2>
           </div>
           <p className="sec-lead">
-            Twelve regular jobs, priced by quantity and finish. Pick one, tell us
-            how many and by when — that is all the shop needs to quote.
+            Thirteen regular jobs, priced by quantity and finish. Pick one, tell
+            us how many and by when — that is all the shop needs to quote.
           </p>
         </div>
 
@@ -44,7 +48,7 @@ export default function Services({ onQuoteService, onHoverPreview }) {
             return (
               <article
                 key={job.no}
-                className={`job${hidden ? " hide" : ""}`}
+                className={`job reveal${hidden ? " hide" : ""}`}
                 data-cat={job.cat}
                 onPointerEnter={(e) => {
                   if (e.pointerType !== "mouse" || !onHoverPreview || !job.img) return;
@@ -70,12 +74,25 @@ export default function Services({ onQuoteService, onHoverPreview }) {
                 <span className="no">{job.no}</span>
                 <div className="job-main">
                   {job.img ? (
-                    <img
-                      className="job-thumb"
-                      src={job.img}
-                      alt={job.title}
-                      loading="lazy"
-                    />
+                    <button
+                      type="button"
+                      className="job-thumb-btn"
+                      aria-label={`View ${job.title} sample`}
+                      onClick={() =>
+                        onOpenLightbox?.({
+                          src: job.img,
+                          alt: job.title,
+                          caption: job.title,
+                        })
+                      }
+                    >
+                      <img
+                        className="job-thumb"
+                        src={job.img}
+                        alt={job.title}
+                        loading="lazy"
+                      />
+                    </button>
                   ) : null}
                   <div>
                     <h3>{job.title}</h3>

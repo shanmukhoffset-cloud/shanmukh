@@ -11,6 +11,7 @@ export default function ServicesPage({
       <Services
         onQuoteService={onQuoteService}
         onHoverPreview={onHoverPreview}
+        onOpenLightbox={onOpenLightbox}
       />
       <DesignDesk onOpenLightbox={onOpenLightbox} />
     </>

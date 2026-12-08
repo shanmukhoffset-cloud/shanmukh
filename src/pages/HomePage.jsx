@@ -27,6 +27,7 @@ export default function HomePage({
       <Services
         onQuoteService={onOpenQuote}
         onHoverPreview={onHoverPreview}
+        onOpenLightbox={onOpenLightbox}
       />
       <WeeklyJobs />
       <PrintMethods reduced={reduced} />

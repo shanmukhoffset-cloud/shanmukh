@@ -670,6 +670,7 @@ export default function Stage3D({ selectedService, onSelectService, reduced }) {
 
     const map = {
       "Visiting / Business Cards": visiting,
+      "Bill Books": diary,
       "Logo / Graphic Design": visiting,
       "Flex / Banner / Vinyl Printing": banner,
       "Wedding Invitations": invite,
