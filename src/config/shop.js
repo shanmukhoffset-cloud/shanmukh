@@ -1,5 +1,5 @@
 /* Set to false to restore the full site */
-export const SITE_MAINTENANCE_ERROR = true;
+export const SITE_MAINTENANCE_ERROR = false;
 
 /* ============================================================
    EDIT YOUR SHOP DETAILS HERE — this is the only place.
